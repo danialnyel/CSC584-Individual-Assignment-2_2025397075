@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Personal Profile Form</h1>
+        <form action="ProfileServlet" method="post">
+            <input type="hidden" name="action" value="save">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" maxlength="100" required>
+
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" name="studentId" maxlength="20" required>
+
+            <label for="programme">Programme</label>
+            <input type="text" id="programme" name="programme" maxlength="100" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" maxlength="100" required>
+
+            <label for="hobbies">Hobbies</label>
+            <input type="text" id="hobbies" name="hobbies" maxlength="255" required>
+
+            <label for="intro">Short Self-Introduction</label>
+            <textarea id="intro" name="intro" rows="5" maxlength="500" required></textarea>
+
+            <button type="submit">Submit Profile</button>
+        </form>
+        <a class="btn btn-alt" href="ProfileServlet?action=list">View All Profiles</a>
+    </div>
+</body>
+</html>
